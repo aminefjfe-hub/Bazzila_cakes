@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BAZZILA CAKES | كيكات حسب الطلب في بوزريعة</title>
+<meta name="description" content="كيكات وحلويات حسب الطلب في بوزريعة مع التوصيل في الجزائر العاصمة.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{cream:'#FFFDF9',line:'#F1E5DC',cocoa:'#2A1A1F',berry:'#9E3B56',gold:'#C89D54'},fontFamily:{sans:['"IBM Plex Sans Arabic"','sans-serif'],brand:['"Cormorant Garamond"','serif']}}}}</script>
+<style type="text/tailwindcss">
+html{scroll-behavior:smooth}section[id]{scroll-margin-top:5rem}
+.btn{@apply inline-flex items-center justify-center rounded-full px-6 py-3 font-bold transition}
+.solid{@apply bg-berry text-white hover:bg-cocoa}
+.ghost{@apply border border-gold text-cocoa hover:bg-line}
+.field{@apply w-full rounded-xl border border-line bg-cream px-4 py-3 outline-none focus:border-berry focus:ring-2 focus:ring-berry/20}
+.awning{height:18px;background:radial-gradient(circle at 50% 0,#9E3B56 17px,transparent 18px) 0 0/36px 18px repeat-x}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="bg-cream text-cocoa font-sans leading-relaxed">
+
+<header class="sticky top-0 z-30 bg-cream/95 backdrop-blur border-b border-line">
+<nav class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-x-4 px-4 py-3">
+<a href="#home" dir="ltr" class="font-brand text-2xl font-bold text-berry">BAZZILA CAKES</a>
+<a data-wa="مرحباً BAZZILA CAKES، أريد طلب كيكة" class="btn solid !px-4 !py-2 text-sm md:order-3">اطلب كيكتك</a>
+<div class="order-last md:order-2 w-full md:w-auto flex justify-center gap-6 pt-2 md:pt-0 text-sm font-medium">
+<a href="#home">الرئيسية</a><a href="#catalog">الكتالوج</a><a href="#events">المناسبات</a><a href="#location">الموقع</a>
+</div>
+</nav>
+</header>
+
+<main>
+<section id="home" class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center px-4 py-12 md:py-20">
+<div>
+<p class="inline-block rounded-full border border-gold px-4 py-1 text-sm">بوزريعة • توصيل متوفر في الجزائر العاصمة</p>
+<h1 class="mt-5 text-4xl md:text-6xl font-bold leading-[1.35]">كعكات وحلويات تُصنع بحب لكل لحظة لا تُنسى</h1>
+<p class="mt-4 text-lg text-cocoa/75">أخبرنا بالمناسبة والفكرة، ونصمّم لك كيكة على ذوقك بالاسم والألوان التي تحبها.</p>
+<div class="mt-7 flex flex-wrap gap-3">
+<a data-wa="مرحباً، أريد الطلب من BAZZILA CAKES" class="btn solid">اطلب الآن عبر واتساب</a>
+<a href="#catalog" class="btn ghost">تصفح الموديلات</a>
+</div>
+</div>
+<figure class="max-w-md w-full mx-auto">
+<div class="awning"></div>
+<img data-src="images/crown-cake.jpg" alt="كيكة التاج والفراشات الذهبية" data-zoom class="w-full aspect-[4/5] object-cover rounded-b-[2rem] cursor-zoom-in">
+<figcaption dir="ltr" class="mt-3 text-center font-brand text-xl text-berry">Gâteaux personnalisés, sur commande</figcaption>
+</figure>
+</section>
+
+<section class="border-y border-line bg-white">
+<ul class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 px-4 py-8 text-center">
+<li><b class="block text-berry">تحضير حسب الطلب</b><span class="text-sm">Sur Mesure</span></li>
+<li><b class="block text-berry">توصيل</b><span class="text-sm">في الجزائر العاصمة</span></li>
+<li><b class="block text-berry">حجز مسبق مضمون</b><span class="text-sm">بعد تأكيد الطلب على واتساب</span></li>
+<li><b class="block text-berry">محلنا</b><span class="text-sm">في بوزريعة</span></li>
+</ul>
+</section>
+
+<section id="events" class="max-w-6xl mx-auto px-4 pt-16 text-center">
+<h2 class="text-3xl font-bold">لكل مناسبة كيكتها</h2>
+<p class="mt-2">اختر مناسبتك لترى موديلاتها.</p>
+<div id="filters" class="mt-6 flex flex-wrap justify-center gap-2"></div>
+</section>
+<section id="catalog" class="max-w-6xl mx-auto px-4 py-8">
+<div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+</section>
+
+<section class="bg-line/50 px-4 py-16 text-center">
+<h2 class="text-3xl font-bold">آراء الزبائن <span class="font-brand text-berry">Retour Clients</span></h2>
+<p class="mt-3 max-w-xl mx-auto">ننشر ردود زبائننا على حسابنا في إنستغرام. اطّلع عليها هناك، أو أرسل لنا رأيك بعد استلام طلبك.</p>
+<div class="mt-6 flex flex-wrap justify-center gap-3">
+<a href="https://instagram.com/bazzila_cakes" target="_blank" rel="noopener" class="btn solid">شاهد الآراء على إنستغرام</a>
+<a data-wa="مرحباً، هذا رأيي في طلبي من BAZZILA CAKES: " class="btn ghost bg-white">أرسل رأيك</a>
+</div>
+</section>
+
+<section id="location" class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-8 px-4 py-16">
+<div class="self-start rounded-3xl overflow-hidden border border-line bg-white">
+<img data-src="images/storefront.jpg" alt="واجهة محل Bazzila Cake" data-zoom class="w-full aspect-[4/3] object-cover cursor-zoom-in">
+<div class="p-5">
+<span class="rounded-full border border-gold px-3 py-1 text-sm">محلنا في بوزريعة</span>
+<p dir="ltr" class="mt-4 text-right">Q2H8+PGJ Bazzila cake, Rte Neuve, Bouzareah</p>
+<div class="mt-4 flex flex-wrap gap-3">
+<a class="btn solid" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Q2H8%2BPGJ+Bazzila+cake%2C+Rte+Neuve%2C+Bouzareah">افتح في خرائط جوجل</a>
+<button type="button" class="btn ghost" onclick="zoom('images/storefront.jpg','واجهة المحل')">كبّر صورة المحل</button>
+</div></div></div>
+<form id="order" class="rounded-3xl border border-line bg-white p-6 space-y-4">
+<h2 class="text-2xl font-bold">طلب سريع</h2>
+<label class="block">الاسم<input name="name" required class="field" autocomplete="name"></label>
+<label class="block">نوع المناسبة<select name="type" required class="field"><option value="">اختر المناسبة</option><option>عيد ميلاد</option><option>تخرج</option><option>خطوبة</option><option>مناسبة أخرى</option><option>حلويات وتحليات</option></select></label>
+<label class="block">تاريخ الاستلام<input type="date" name="date" required class="field"></label>
+<label class="block">الحي في الجزائر العاصمة<input name="area" required class="field" placeholder="مثال: بن عكنون"></label>
+<label class="block">ملاحظات التصميم<textarea name="notes" rows="3" class="field" placeholder="الألوان، النكهة، عدد الأشخاص، الاسم على الكيكة"></textarea></label>
+<button class="btn solid w-full">أرسل الطلب عبر واتساب</button>
+</form>
+</section>
+</main>
+
+<footer class="bg-cocoa text-cream text-center px-4 pt-10 pb-24">
+<p dir="ltr" class="font-brand text-3xl">BAZZILA CAKES</p>
+<p class="mt-2">بوزريعة، الجزائر العاصمة • Livraison disponible sur Alger</p>
+<a href="https://instagram.com/bazzila_cakes" target="_blank" rel="noopener" class="mt-3 inline-block underline text-gold" dir="ltr">@bazzila_cakes</a>
+</footer>
+
+<a data-wa="مرحباً BAZZILA CAKES" aria-label="تواصل عبر واتساب" class="fixed bottom-4 left-4 z-20 btn bg-[#25D366] text-cocoa shadow-lg">واتساب</a>
+
+<dialog id="box" class="bg-transparent p-2 max-w-[95vw] backdrop:bg-black/85">
+<form method="dialog" class="text-left"><button class="btn bg-white !py-1 mb-2">إغلاق ✕</button></form>
+<img id="big" alt="" class="max-h-[80vh] max-w-full mx-auto rounded-xl"><p id="cap" class="text-white text-center mt-2"></p>
+</dialog>
+
+<script>
+const IMG={"images/matilda.jpg": "data:image/jpeg;base64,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
